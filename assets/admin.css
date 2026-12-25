@@ -1,0 +1,138 @@
+.ursilk-pod-wrap {
+	max-width: 1040px;
+	margin-top: 20px;
+}
+
+.ursilk-pod-hero {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 24px;
+	flex-wrap: wrap;
+	background: #f7f3eb;
+	border: 1px solid #e2d8c5;
+	border-top: 3px solid #a8875a;
+	border-radius: 6px;
+	padding: 26px 30px;
+	margin-bottom: 22px;
+}
+
+.ursilk-pod-hero h1 {
+	font-family: Georgia, "Times New Roman", serif;
+	font-weight: 400;
+	font-size: 28px;
+	line-height: 1.2;
+	margin: 4px 0 10px;
+	padding: 0;
+	color: #1b1916;
+}
+
+.ursilk-pod-eyebrow {
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: #8a6b3e;
+	margin: 0 0 6px;
+}
+
+.ursilk-pod-lead {
+	font-size: 14px;
+	line-height: 1.6;
+	color: #4a443c;
+	max-width: 680px;
+	margin: 0;
+}
+
+.ursilk-pod-badge {
+	display: inline-block;
+	padding: 6px 14px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.ursilk-pod-badge--ok {
+	background: #eaf5ee;
+	border: 1px solid #c3e2ce;
+	color: #1a6340;
+}
+
+.ursilk-pod-badge--wait {
+	background: #fbf4e4;
+	border: 1px solid #e6d1a3;
+	color: #7a4f12;
+}
+
+.ursilk-pod-grid {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	gap: 20px;
+}
+
+@media (max-width: 900px) {
+	.ursilk-pod-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.ursilk-pod-card {
+	background: #fff;
+	border: 1px solid #e0dcd4;
+	border-radius: 6px;
+	padding: 24px 26px;
+}
+
+.ursilk-pod-card h2 {
+	font-family: Georgia, "Times New Roman", serif;
+	font-weight: 400;
+	font-size: 22px;
+	margin: 4px 0 10px;
+	color: #1b1916;
+}
+
+.ursilk-pod-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 18px 0 20px;
+}
+
+.ursilk-pod-btn-dark.button-primary {
+	background: #1b1916;
+	border-color: #1b1916;
+}
+
+.ursilk-pod-btn-dark.button-primary:hover,
+.ursilk-pod-btn-dark.button-primary:focus {
+	background: #8a6b3e;
+	border-color: #8a6b3e;
+}
+
+.ursilk-pod-steps {
+	margin: 12px 0 0 18px;
+	color: #4a443c;
+	line-height: 1.65;
+}
+
+.ursilk-pod-steps li {
+	margin-bottom: 6px;
+}
+
+.ursilk-pod-links {
+	margin-top: 16px;
+	padding-top: 14px;
+	border-top: 1px solid #eee7da;
+	font-size: 13px;
+	color: #6c655c;
+}
+
+.ursilk-pod-links a {
+	color: #8a6b3e;
+	text-decoration: none;
+}
+
+.ursilk-pod-links a:hover {
+	text-decoration: underline;
+}
